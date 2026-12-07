@@ -4,14 +4,14 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
 <title>Tarang Shah — AI/ML Engineer</title>
-<meta name="description" content="Tarang Shah, AI/ML engineer in Solapur, India. RAG pipelines, LLM fine-tuning, agentic AI and AWS ML systems — projects, IEEE research and contact."/>
+<meta name="description" content="Tarang Shah — AI/ML Engineer &amp; Incoming Junior AWS DevOps Engineer (Trimaya TechnoSol, Pune). Published IEEE researcher building RAG pipelines, multi-agent orchestration, and AWS ML systems."/>
 <meta name="theme-color" content="#FAF7F2"/>
 <meta property="og:type" content="website"/>
-<meta property="og:title" content="Tarang Shah — AI/ML Engineer"/>
-<meta property="og:description" content="RAG pipelines, LLM fine-tuning, agentic AI and AWS ML systems. Projects, IEEE research and contact."/>
+<meta property="og:title" content="Tarang Shah — AI/ML &amp; AWS DevOps Engineer"/>
+<meta property="og:description" content="Published IEEE researcher, multi-agent AI builder, and incoming Junior AWS DevOps Engineer at Trimaya TechnoSol, Pune."/>
 <meta name="twitter:card" content="summary"/>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23BF4220'/%3E%3Ctext x='32' y='43' font-size='30' font-family='Georgia,serif' font-weight='900' text-anchor='middle' fill='white'%3ETS%3C/text%3E%3C/svg%3E"/>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tarang Shah","jobTitle":"AI/ML Engineer","address":{"@type":"PostalAddress","addressLocality":"Solapur","addressRegion":"Maharashtra","addressCountry":"IN"},"knowsAbout":["Machine learning","Retrieval-augmented generation","LLM fine-tuning","Agentic AI","Amazon Web Services"],"sameAs":["https://linkedin.com/in/tarang-shah","https://github.com/tarang-shah-18"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Tarang Shah","jobTitle":"AI/ML Engineer & Incoming Junior AWS DevOps Engineer","address":{"@type":"PostalAddress","addressLocality":"Solapur","addressRegion":"Maharashtra","addressCountry":"IN"},"knowsAbout":["Machine learning","Retrieval-augmented generation","Multi-agent orchestration","LLM fine-tuning","Agentic AI","Amazon Web Services","DevOps"],"sameAs":["https://linkedin.com/in/tarang-shah","https://github.com/tarang-shah-18"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
@@ -723,6 +723,61 @@ body{cursor:auto;}
   *,*::before,*::after{animation:none!important;transition:none!important;}
   .sr,.sr-left,.sr-right{opacity:1;transform:none;}
 }
+
+/* ===================================================================
+   EXPERIENCE OFFER CARD, PROJECT LINKS & DOI PILL
+=================================================================== */
+.exp-offer-card{
+  display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.5rem;
+  padding:1.6rem 2rem;margin-bottom:3rem;
+  background:linear-gradient(135deg,#FFF8EC 0%,var(--gold-lt) 100%);
+  border:1px solid rgba(143,98,36,0.3);border-left:5px solid var(--gold);
+  border-radius:0 12px 12px 0;
+}
+.exp-offer-kicker{
+  font-family:var(--r-mono);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--gold);font-weight:700;margin-bottom:.35rem;
+}
+.exp-offer-role{
+  font-family:var(--r-serif);font-size:1.5rem;font-weight:800;color:var(--ink);line-height:1.2;
+}
+.exp-offer-company{font-size:.9rem;color:var(--ink2);margin-top:.25rem;}
+.exp-offer-pkg{text-align:right;}
+.exp-offer-pkg .pkg{
+  font-family:var(--r-serif);font-size:1.7rem;font-weight:900;color:var(--coral);line-height:1;
+}
+.exp-offer-pkg .pkg-sub{
+  font-family:var(--r-mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--ink3);margin-top:.3rem;display:block;
+}
+.exp-status-pill{
+  display:inline-flex;align-items:center;gap:.35rem;
+  font-family:var(--r-mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;
+  padding:.25rem .7rem;border-radius:999px;font-weight:600;margin-bottom:.5rem;
+  background:var(--teal-lt);color:var(--teal);
+}
+.proj-card{display:flex;flex-direction:column;}
+.proj-stack{margin-top:auto;padding-top:1.2rem;}
+.proj-links{display:flex;gap:.9rem;margin-top:.9rem;flex-wrap:wrap;}
+.proj-link{
+  font-family:var(--r-mono);font-size:.65rem;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--coral);text-decoration:none;font-weight:600;
+  display:inline-flex;align-items:center;gap:.25rem;
+}
+.proj-link:hover{text-decoration:underline;color:var(--ink);}
+.proj-link.live{color:var(--teal);}
+.paper-doi{
+  display:inline-flex;align-items:center;gap:.35rem;margin-top:.7rem;
+  font-family:var(--r-mono);font-size:.66rem;letter-spacing:.04em;
+  color:var(--teal);text-decoration:none;font-weight:600;
+  padding:.25rem .65rem;border-radius:4px;background:var(--teal-lt);
+  border:1px solid rgba(42,107,138,0.2);transition:all .2s;
+}
+.paper-doi:hover{background:var(--teal);color:#fff;}
+@media(max-width:700px){
+  .exp-offer-card{grid-template-columns:1fr;}
+  .exp-offer-pkg{text-align:left;}
+}
 </style>
 <noscript><style>.sr,.sr-left,.sr-right{opacity:1;transform:none;}</style></noscript>
 </head>
@@ -747,7 +802,7 @@ body{cursor:auto;}
     <li><a href="#education">Education</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
-  <a class="nav-badge" href="#contact">Open to work</a>
+  <a class="nav-badge" href="#experience">Incoming AWS DevOps</a>
 </nav>
 
 <!-- ============================================================
@@ -757,7 +812,7 @@ body{cursor:auto;}
 <section id="hero">
   <!-- LEFT: editorial text -->
   <div class="hero-left">
-    <div class="hero-edition">AI · ML · LLM · Automation — 2026</div>
+    <div class="hero-edition">AI · ML · LLM · AWS DevOps — Dec 2026</div>
 
     <h1 class="hero-name">
       <span class="first">Tarang</span>
@@ -765,15 +820,16 @@ body{cursor:auto;}
     </h1>
 
     <div class="hero-roles" style="margin-top:1.4rem;">
-      <span class="r-pill">Data Analyst</span>
       <span class="r-pill">ML Engineer</span>
       <span class="r-pill">AI / LLM Specialist</span>
+      <span class="r-pill">AWS DevOps Engineer</span>
+      <span class="r-pill">Data Analyst</span>
       <span class="r-pill">Automation Architect</span>
     </div>
 
     <p class="hero-bio">
-      Building scalable machine learning pipelines, LLM-powered applications &amp; intelligent automation systems.
-      Transforming complex data into strategic decisions that matter.
+      Building scalable machine learning pipelines, multi-agent LLM applications &amp; cloud automation systems.
+      Published IEEE researcher &amp; incoming Junior AWS DevOps Engineer at Trimaya TechnoSol, Pune.
     </p>
 
     <div class="hero-cta">
@@ -834,10 +890,10 @@ body{cursor:auto;}
       <img src="data:image/jpeg;base64,/9j/2wCEAAgGBgcGBQgHBwcJCQgKDBQNDAsLDBkSEw8UHRofHh0aHBwgJC4nICIsIxwcKDcpLDAxNDQ0Hyc5PTgyPC4zNDIBCQkJDAsMGA0NGDIhHCEyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMjIyMv/AABEIAZABkAMBIgACEQEDEQH/xAGiAAABBQEBAQEBAQAAAAAAAAAAAQIDBAUGBwgJCgsQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+gEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoLEQACAQIEBAMEBwUEBAABAncAAQIDEQQFITEGEkFRB2FxEyIygQgUQpGhscEJIzNS8BVictEKFiQ04SXxFxgZGiYnKCkqNTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqCg4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2dri4+Tl5ufo6ery8/T19vf4+fr/2gAMAwEAAhEDEQA/APWKKBRXEz1wpMUtFFwExRS0UwEoxS0UAJikIp1FIBuKMUtFACYo5paXFAxD0pvNOxRigBuPrRj606koASloooGFFFLQISilopgJiilooC4lFL2opAJQOlLjilxQAlJS0UAJS0UUCCkNLRQAlGKKKBhRRRQIKQ0tBoGNNApaTFAC0hpe1JQAUtJS0AJRmig0ASCilopiCikpRQAUUUUgCiikNFwDNFHSigAoxRRQAUUUtACUUtFFgGmg0tIeKBiUtYGo+JYotR/srTYxe6ljLxq2EhHrI3b6DmrkFhLKA+oXTXEvdI8xxr9AOT+JNN6bk819jTopscSRDaiKo9FGKfSGFISACSQAOpNc94m8aaT4XgJuphLdEfJbRnLt9fQe5ryK98cSeI7l5NbvJIbAE+XY2wYBv98jlvpkfhWkKcnqZTrRjoevX3jnwzprtHcazbeYvVI23kf985qlF8TfCMjhf7XVM93icD88V55Z+PPCumRhLbQp3K91jjiB/mx/Emrh+KPhu4Ty7vwxK8Z4IZkk/nV+zfZmftvNHrVjqdjqkHn2F3Dcxf3onDD9KtivEYrrwZeXAvPDmrz+GtUByBKCImPow5GP0r0Pwj4pn1R5NL1aOOHVoE35iYGO5jzgSRnuPUdqzlBo0hVTdmdXVRtRhS8W0mzFLJnyg/Alx12nufbrV3Fcj8SZo7XwXd3Zk8u4t3jktnBwyyBhjH4Z/Cpiruxc20rnWdaSs/w/fPqnh7T7+UBZLi3SRgOxIyauzQieF4iWUMMblOCPcH1pPR2GndXH0CuZ8GeJDr1ldwzOpvdPuHtpyBjfgkK+PcD8wa6am1bRhFqSuhaSlpKQxCaKDRQMSlpDRQAtFJRQAUUUUCEzS0lLQMMUUtFADaKWigRJSGkFLTAKWkpaACjNFJQAtFFFIBKWikoADRS0lABS0lFAC0GkzVTVNUtdH02a/vZNkMQyccknsAO5J4o3BuxbrgPH/jSXTXTQtEPm6xdYTKcmIN0/4Ee3p1ql4i8SXFtp/wBu1uSS284Zs9IhcqzD+9Mw5x6jgfU15HFf3UN+99FJsuGJO9RyufT0relSvqzlq1raI9h0+fQ/hxoY+3XQuNTn/ezCM7pJXPXHoB6muM1n4o69qE7fYXWwgB+VYxuf8WP9MVxztNdStLI7O5+87nP6mo3CIM78j1rWNJXu9WYSrSastEdTD8TPFkC4GpK4/wCmkKN/Sq2ofETxTqEJil1aSND1ECrFn8VGf1rnIled9kY/E9qvCC3tADKwL+4z+QrTliuhHNJ9SgFnuXLkSSMerHJJ/GnfY5+6gfVhVt7zdwkf4uf6CoWmd+N4HsoApisiBrSRRyF/BhUJTHFWGiXqXqI+WvG8n8KoRCVxVrT9UvtKu4bqyuZIZoWLRsp+6T146YPcd6rkqf4j+VRk+lFriPQ4PjL4lih2Sw2M7Y++0ZU/ocVzfiDxhq3im5hbVpt1tE2Rbw/Io9cdefc5rAoqFTindIt1JNWbPbNJ+MWhRW0NrNpt1ZxxIEUIRIoAGAOx/SovEPxkshZSRaFDO9y64WaVAqx++OpNeMUlT7CF7l+3nax6z8FnkW61SeQki4ZE3HuwDMT+tezV5l8JtOH9iRXgRVjBJHzZZ35BJ9AB0r02uWo/eZ2UFaCCkpGIBAJ69KKhmoUlLRSATrRQaKBhQKKWgBKKWkoAKBRS0AFFFFAhKO9FFAx4ooopkhRRRQMWigUUhBRRRQAUlLSUDCjNFFABRSEUhdVXLMAPUmgBWYIpZiAAMkntXjviXx9p+peJISqNPpum5kjQNgXE3QE/7IrqPivrb6X4U+zQPtlvn8nIPITGW/oPxrx1ltbbwtaiMK15dys8rd0jU4VfxPP4VvShpzM5a9Rp8qK+qandazqU1/eyF5pWyT2A7AegFU8jIBNRvJg7R1pq/NL19hXWlZHHuWvMyu5uI16AVTkkMr5PT+EVJcvysY6dTTYMCTeeiDNC7gW2n+xRCGLBnYZZvSqpfblnJJ9T3pqEsWkY8k8moWPmP7UJAyZWeY8fKvtUq7UIRAXc9hUDOVxDGPmPBqZ5hZoYosGUj53/AKChsCYxogzcyqn+yOtR+bZA/LBI/uTiqIO5ssfqTVuGCab7ihF/vPQCZLm1f/l1Zfo9RSW6HmIkezVdXS8jLzsT7DFO/stcfLK2felcdmZBUr1GKStOSxmjHBDiqjKM4Kc/SncVivSGnsFB6kUzmmI1dB8R6n4avhdabcMn9+JjlJB6Ef1r3Pw38TtB1uBFubhNPvOjQztgE/7LdD/OvneionSjI1p1ZQ2PpPX/ABZp1vNp9ra3kE9zNdJ8kUgbagPzE46cVr6TqsGrG7mtZBJbxy+UrqchiAM4/E184eGPDepeJdSFrYAomf302cLGvv6/SvpDRdGg0LRINNsuEhTCswzlu5P41yVIRhpc6qU5TbbWhpUVymheM4tQ1+88P38a22qWrkABspMB3X8MHB/WurrNxa3N4yUldBSUtFIoKKKM0CCkpetFAxKOlGKMUALmiiigQUUUYoAdmiiimAUUUUrALRSUuaYgoozRmgAoozRmhgJRRVe+ufsen3N1jPkxNJj6AmkNuyOE8cfEGbS79NA8PxC41iVghbG4RE9Bju36DvUP2WXwlYxX2r3cmqa9dsQHnkPlQ8ZJA6Kq9z3rz/4cXcEnjuTV9VmGY4prpnfnLev15NV/Gfi658U6mX2mG1jGyKMHqM5y3qTx+VdPs9eVHF7XTnfyIPF+uya1qalr6S8jiGA5G1Cx67V7DpWOqhbdG7kE1VJxVtDuto/bINdCXKrI52+Z3ZQJ+bPvU8B/eL9agkUqxBp0ZwcjqKroSSTf69vpSKcRSfQfzpZTvIkHfg00dCPWhDEJxCPeo1OGFKTlCvcGm0xEkBxK0nUqCajPJz3NOjOCR2YYptIARtrZ25PYVeS4WBQW/eTHsei1QH3hTgQWy33R29aGgLwnuLjkysB6IMD86UJz/rnz/v1nvI79Tx6DpTKLDua2JkGUuG+jciopLndxPH83Z1qpDNIhwrj6MetWWxMNrr5b+/Q0guRl0PcUhVCOCB+NRvG0Z+YfjTadgA4zwciiiimI0tF17UfD98t3p9w8Tj7yg/K49COhr0ZvjbP9iKrpQ+07cbi/y59a8npKzlTjLVlxqSirJm1put3cnjS01mWTNy14kjt9WGR9McV9RK6uoZCCp7ivk3SxnVrTAyfOU4HfmvbrfxC2kfEm20kvmDULaPzE3cJNg8/jjBrGvHaxvh52vc9GopKBXKdotJ3paTFAwHWlpO9LQAUUUCgQYo4paWgBtBp1JTsAtFFJQIKWkxS0AFFFFIAozRSUXGLRSUZpiF6VS1a3a70W+t0+/LbyIv1KkVcpGcKVH944pA1dWPkmBngk4JU/dP07innkNXQ+PPD7eHfFNzAqn7NOTPA3qrHkfgciucicBsN0PFekndXR5ck07MR1/dgjqOadby4zGx4bp9aeV2/KfwPrUD27dV59qYh88ZYbh1HWq68Gp1llXh0Yj1oby25KkH6UCGj26UUhKj7uauWGlX2puFtrdmXOC54UfjSlJRV2OMXJ2SKD4pteh6Z8M5ptrXl1tzztRf8AGuwsPAGi2qqrRSTv/tNgfkK5Z46mttTrjgqj30PDCCvVSPwpu4V9HN4Z02yRcWUOG7YJ/nSf2PppXabGDB6jYOayeYJfZNVgLrSR850nFez+I/h7puqRtLYxraXQHBQYVvqOleX6h4X1jTZWWaykZQfvoMj/AOtXRSxVOouzOarhalPpcyKK1bbQLmUBpsxj0xk1fHh63x83m59S2Kt14IUMNUl0OaI9amt5tp2SElD0z/DWxc+HsDMEnPo1Ys0Elu+yVCrfzqozjPYidGdP4kW2OwlW6VC0IPKHB9KWJvOi8sn94o+Unv7VCHZTj9DVIgUqy9VNJTxP60puBTAjwce3rTc05pC3/wBemjpQIu6XfnTLxbtU3Sx8p7H1+tdH4OkudZ+IFlfXUoxC/wBonlYgKiIP0HQVyArc8Kanp2la3Fc6nbPPApGFDcA56sO49qmSuiovVXPp6CVbiBJUB2uMjIxkdjUlZ2jaxZa5pqXthKskTcHHVT6GtGvOZ6id0FFFFBQUUUUAFLSUUALS0lKKaEFNNOppoAdSUZooYgoozRSGFFFFFhBRRRTQwxRS0hpXAKyvEa6l/Yk8mkEfb4sSRKRw5HJX8RxWqK4/4j+J5/DHhkzWnF3cyCGJ/wC5kElvrgfnTiruyJm0ots8l8TeObzxHp4sNX06Fbq3kJjmQFGQ9CpBz/TpXH4JyccUrySTSPNK7PI53MzHJJ9SaWMsCSvbrXoxioqyPMlJyd2KspVdpG5ad56+hozA3UMp9qaRFnChmPvT0EONwOy/nVdneaQIoLMxwAB1qVoyFJbjjhRXW/D/AEJL2/a9uFDLH9wH9TWdWoqcHJmlKm6s1FF7w34H3xJcX0ec87W4Feg2enQWkarGijA4wMAfSrAQAAAYA9KeBXhVasqjvJnvU6UaatFE8AGTWhZR7pC5HC9KpRJtGT3rTshiEn1NFNak1XoLfJvtmPdeayhW2+PLbd0wc1iCnUWpNF6WF7VWuYQwyVBHfIqzQRuBHrWZsc/PoenXBy9vtY90YrVGfwpasp8maRG7bvmFbxG1ivcGlpqcl1Hyo881HTbjTpdky5U/dcdGrGvrKO5hIK5/mPpXq11axXcDQzIGQ+vauE1TTJNMudjZaJuUf1rqo1rvzMqlNNWZ53cW0lpLg9P4WHemyESqJAPm6MP6101/Zo+VZco/T2Nc5cW0lpKVYZU9D6ivTp1OZa7njVqDpu62IaMD0pKXrWxzhkdhRRRQAAUGikNAHpvwW1GePxDe2G4mCW38zaegZWAz+RNe5ivCPhso0fULeRsHUNUZYoYu8cAO55G9M4wPpXuwrhr/ABXPQw/wC0uKTvS1kbiUYpaKADFGKKKACgUUUIBc0hopDTELRSUUDCloooAKKKKACiiii4C0UUUAJXI/Ebw1J4m8LvDb4+1WzieEE4DEAgr+INddUV2sLWkyzkLCY23knGFxz+lEW07oUkpRsz5KZGjdkdSrKcEHsaWNwkgY8jvRO6vczMjFkMjFWPcZ4NMr0lqjyti9sVxuADD1oxtBOAo9TVEEqeGI+hqVcuw3Eke5osFx0pyox0P616X4F2wwxxr0ZefrivM2O5xjoOlem+C4/MEeDjy0BPfj+lceN/hnZgf4h3OKnhj+XcfwqDtVuI5jX6V4yPZkPq/a8QL+JrPzWjb/APHun0rWG5hV2HzAtbyAddprGHStsVjzR+VOy9s5FFQKT6CUYpO1OFQalG6TbKGHRhUYq5dLuiPtzVIVLKjsOqhrFtHdWDJIO4wfQ1eqpqB/0bH+0KFuVucDe2boHiYcjkGseSCO4iMci5B/Su7ubZZ1wfvDoa46eIxXMsf91iK9CjUuctaCRyl3ataT7G5U8qfUVBW7rMe61V+6t/OsKvSpy5o3PGrQ5J2QUUtJ3qzIKM85oqW0jhmvIYrm4+zwO4V5tm7YPXHehgdT4Blu7nxRb20Cs09zIFmuGO5kiHLBfTIGM+nFfSArlvBvgnSvC1qZrORrm4nQb7lz95eo2gcAf5zXVVwVZqUtD0aEHCOoUtFFZ2NgoooosAuaMUneimAtJ3oooELTaWigBKKKWgAooopDENFBooAWiiigAoooFABXP+OhOfA2tC33eZ9lbG3rjv8ApmuhprosiMjqGVhggjIIpp2dxNXVj5CFLW/45s7XT/G2qWtlEsUEcoCovQHaCf1JrAr0k7q55TVnYQ04PtAUdT1ppphBB460xF2ytrjUtQgsbNN88rbVHp7n2Fe56FokGh6clrF88mMyykcu3r9PQVi+A/Ci6Fp4vbpP+JhcqC2f+WSn+Ee/rXTahqFnpdm91ezpDCvdj1PoB3PtXi4vEOrPkhse1hKCpR557smNWIj8gzXk+t/EO71B2ttIRraE8GZ/9Y307L/Os6w8Q6zpynytSlIPJWRt4/XNOGBqON3oTUx9NSstT23PFatvFiBAw5xXhsfxL1i0cMZ7eUjs0IP8sVr2vxtuEAF1o8cvqY5Cn881ccHUjqZzxkJbHsPlj3rO1KDG2VR7GuX0j4r6HqRUTxzWZPBMmGAPoSP512EN9YX0OYrqGWNhjKuKipTaVmiqdVXujJFOoZQsjKCCAcZorkO5MQjIrOddkhU1pVTugC4IIJ70hpkHeq1+ubYn0INSyzxQDdLKiD1ZgKzptd0d1eI6naZIxjzVpqMnshuUVuysa5PU1A1OcD1/pXSm9te1zCw9RIDXP6nNZz3m63uYpJCPnRXBIrpopqWxnVlFrcw9VTOnSn0AP61zFdndQefayR92UgVxpBUkEcjg16dB3VjyMXG0kxKKKStzkClRGlkSONC8jkKqqMliegFJX0V4B8M6HaaNaanbafD9rkQN9obLMQQCCM5xwe1RUqciuaU6bqOyOh8M2lxZeF9LtbvP2iG1jSQHsQo4/DpWtSdBRXnt3dz00rKwtFFFFwAUtFJTAKKKKACiiigAoopaBCUUgNFFwFopKKQwpe1JS0AFFFFABRRRQAtFJS0AfOvxW0yTT/Hd1Mw/d3qLOjY9tpH5iuKFe6fGnTIp/C9tqO0eda3AQNj+Fsgj8wK8KFd9GXNA82tHlmx1dF4F0pdV8V2yyqDDBmeQHp8vT9SK55EeR1RFLOxwqgZJNdz4e0a70mKZmJNzdIIzEnJA67c+uaqqm4NJ2JptKSbVz0SbxRoEG7fq9nkdQsgJ/SvJPE+s3HiHUTcTXMcdsh2wW6ksVHrwMZP19qbf+ENe02za7ubArAg3OyurbR6kA10/w20GGeOXWbmMOVcx24bkAj7zfXnFcUKdHDxdSLudk6lbESVKSsYGneDdZuwrRWEiI3R7lxED+HJrSk+HeteUzf6FIQMhFnfJ9ugr1F5EiRnkZVVRksxwAKppqv2gj7BaT3a/89Fwkf8A30xGfwzXP9erSeiOj6jRiveZ41LoU0UjRy2gV1OCvnMpH5g1Uk0aVeRBOo9sSD9MGvZtcs5p7YG80uEMw+R1ufnH/jtcHM32aUrOjxqD948j8xXRDFTe6M3gqdrpnFiKa2mGzD9mXoSPQg81v2GqXFkYjFI8bxucnPO1h3/EfnXQi0tbuACWKOVGHBIz+RrH1HTDpkRnXdNYZAdc5kh9we4+tWq8amjWpnLCzormTuj0Xw3qd1f6Yj3DZlTALf3h6mtv7RIB0Wue8LtbPpm+2njkjGMsG4HHf0NXX1vSkcodTst4/h+0Jn+deXUhLmbSPThOCSTauJr+ujSNNe4f5nPyxp0yf8K8wvPGurTx4a7MZ3E4iAXjsK1vFl/9ulUbx5SZIweMVylro4uY2uHZxBuKiQ/xsP4VHc889hXfhaMVG8lqcGNqT5kosoXOo3N2T5szkE5OWJzVbIroI9HVT8rRoO3ybz+vH6Vaj0vJAFw/0WNB/Suz2sFojj9hVlq0csrlTlGIPsaeJpBKJQ7eYOd2ea6z+w2YcXeD/tQo39KrT6DcgZC2s/ts8s/pxQq1N9ROhVj0HaXqQvUMcmBMo5/2h61ja1b/AGe/YgYWQbh/WleJrK8V0V4ZEOdknP69xV7xBsms7e4QhhuxkH1H/wBaoUeSaa2Zq5+0pNS3Rz+aKKK6DkA19M+AIJbbwZp8MwKyJGAVPUH0rx34aeE5PEHiCO7uIC2m2h3yMw+V27J784J9q+hIIUgjEaDAyT9SeTXLiJp+6dmFg/iJaKQUtcx2C0UmaKBC0ZpKKBi0UlApiFooooAKKKSgQgpaQUCkMWiiigApaSigAooooAUdKKQUtAAOtLSUtAHK/EfT31LwDqkUSF5I4xMqgZJ2sCf0Br5nDCvq7XtWi0jTnnlIC454zx9O/pXjmseFNH8R2L3fhuMW99EMvbH5Q4+nY+44rWliIwfLIyq4SdSPtInIeHtQsdJW5v7geZcqAlvEOuTnLe3bn3rrvBusazMl3qrWX2hXfy1IQkRgDJC46deTXnS28lvfGG4iaOSMnejjBBFe0/DOMReC4GHWSaRz/wB9Y/pV4ySVK/cwwMf32vQlfxNa3lpc211A8JeJkORuHIxTfAcax+CdO24+ZWY/Usa6K70qz1AYngVm/vjhvzrjvCU19pWiPC0BmtbS5lgfA5QhvX8RXmKzpNRPVl/Gi/Jj/FWrWmmyK96k1yV5itVX92T6seh/zxSW2m+JPE/hC91u31eG2SGF3isbIb5TtHRj1BOOldKuo6ff2sgLqrbCdsnBHFcnoSWFiqyCV4LvcSWjcoT+WM1tRnCMdUZVqFScvdlY89vbfXp4bNke7n8xN3nLO7BsnPOTgYFdN4b8K+INT0a+vra8WdrWby1glG4TYGWw3YjOK6C803SJV/dwAbj8wVioP5EUw3cNrZpYxzMkCjCwRk459h1rb6xFrVGKwNRO8ZW+ZgaPdxT3JtVRrW6JIa1kP3j/ALB9faumi0W6vX+zSWsvlSjy3ypA2ng/zqGz8HxaoB5umNBB1EjsUb6gdf5V0N74vtNH1e20phvkQxh2Z8FVPfpzgDJrF+9P92dDqOnBqo0eV+GtEtr12hlgubu6aUxxwRSbF46knrW7qnw7ms42kk0eSNAMkw3PmFR7g5rb+FWns0V1qrrgTSFYs+5yT+or07VRidM91rStiJqTs9jmoUafLFOO58xf2U8usQ6dDNlZmADHjaO5P0Ga27m5hDhY8rBGPLgTqQo6fiep96ddwLZ+Mb5HIQQwS7M++VH/AKFWbdQX0khECgJjqGAY/j2rrcueKuc8Y8kpOK2LBuQhzPMlsv8AdPLn8KtR3+jovzajdeZ3/d4A/Stz7BBeeCIrO18PfZ75JUmFz56O02Dzk8Ed+PpXNz6FK19NNPDctNKxby3j6sf9rp+OazvTelylKsteUvxXwfLW88dwg6qeG/z+FXbe5juASuQw+8p6inarpXhix8M20Kzk61FH/rLP5sv1wx6Ec4rntKv7h7lVmtpC/wB0uqY496JUla6CGIbdpI2tR0+O/g2sAHXlGI6H/CuQ1mw/s6+MKlvKdRImT2PY/Q5H4V3qjIrm/GHlwzaVI8YkzA4KEkZAkbHI+tOhJ35RYmCtzHJkHqCMDrUkMMtxPHDDG0ksjBURRksT0AqS4uLeZQsFits2fmKys278G6V2Xwm0ibUPGkN4I829irSSOegYgqo+uT+ldTlaNzjjFylY9n8G6RJofhPT9PmULNHHmUD+8Tk/zxW/RiivObu7nrRXKrBS0lL3oGFFLRQAlFLSUAFAooHWgQtFFFMApKMUUCEFLSAUtIYUUUUDCiiigAooooEA60tJS5oAKBRRSA89+JszfZ4IgTtLjI/AmqngvwkLvTv7VkuJYJ2J+zbOgxxlh3B9KsfEeGSeW2jjXLNKqqPUkHFdQl3b6BpkFsV3eRCoIHAGBXPOVrnoc0lRjGG7PGPibYyQeI4LuWIRyTQmKQDu6d/oQRiu1+H2F8E6fj0f/wBDNcV8QNYu9YvpXukCxIVa3Cr0A4IJ78H9K7D4evu8F2Q/utIP/HzXRWd8NH1PNpwcMVJNdDsYWySKwrFxonjm4tJfls9bUSQk/dFwowy/UjBrXhbEgHrxUGvaJFrultas5imUiSCdfvRSDowrjpSSdnszprxbWm6I9d0O1ee2EcYikmkwxXgYwSTj1q9HY2sdstuLeMxL0VlBrG0zxBLe3ltpWsxrba3algyk/LcrjHmRnvnHI610NVUTi7DhU54lBtD0ljk6dbZ9oxViCws7b/UWsMXuiAGp6dUXKCuC8babBbyhbPfLqusv9niiYgqnA3yDuMKMenOa6rXtf0/w5p5u9Ql25B8qFfvzN6KP69BWF4V02+v9Rm8Va2my8nXZaW5HFvD2H1P+PrW1K9P94znqtVX7NfPyOo0HS4dH020sIB8kIVM/3j3P4mtTW/lni/3TUVuD5sQ9WFSa9xcRf7p/nUbwbZW1WKR4V40tFbxVHL5giS4fyHkPRc8A0xIGhURucsgwT7itfxjYrdyTRt/Eevoexqjpk630SSzAC5iYR3Kd9w6N9GHP1zXZGV6S8ieRRrPzOl0zSdRXTI3SVFZssIpM4wenI6VTvVv4mzdWMoA43Rjev6V2i42jHTFOrz1Vd72O3l0sebSXQY4SCXPuuKdCkhG5oyo9xXopUHsKY8SsrKVBBHpWqxHkZOj5nDAYWuY8bwMboMCTHaRw25/66OGlYfhnFdpcCHTzcXlwu63tjnywcGVznZGPdiPyye1c94wspbDwNp5uSDeXl+91cN6uytkfh0rvoOzT7nm4lXVl0OIsrKa+lKQqOBlmJwFHvX0N8No9KtfDCWdh/wAfEZ3XRP3nc/xf7vYV41p9kbbw5bXPI+0yPn8OB/I13/wrdv7Xukz8phOR+Ip1ajlp0NaGHjGCm9z1igUUtYmgUClooAKKKTPNAC0lLRQISlFJiloAKKKKYBSUtBoEJRQOlFIYUUUUAFFFFABRRRQAUUUtABRRRQBzniO1SS+0+Vxws8bfiG/+vWJqvnXurvZqfmaXAz+ldH4lhaWyQKdrZIVvQ9R+orFTGp3FvqVsQlzGwW4ibgqw/wA/jXFVXvHdQlaKZDr/AINsT4burfYs988LskjD7rBTjb6c1zPwvn83wmUPWK5dT+h/rXcX+vQLq0EM48hs4Qu3yyqfQ+oPauN8G2v9nX/iDT+0V8WUezDIrVSvSlH0ZytSdWM5bu51xq9BIJFHqOtUAacjtG+5TzXMdL1JdW0Sw1y0FvfQ7tvMcina8beqt1BrmHh8aaC/l28ker2a/d+0IWcD3ZcN+YNdlFcJIAM4b0NWAwQZJxW0ajSsc7gr3scGfGWtR/LJ4UbeOuLpgPyMeaibXPGupHbY6Xb2Cn+Py2lYfi+F/Su6eUyPn8qFJPen7XskP2a63+84vTfBn2e9XVdbuH1DUnPyea2/b9T0wPQcV2CclR2qa18r7RPNKwypEag9hgH+v6VPPJbugKY3juBUyblq2VFqPupDrRd95CMfxZqPXzm8Qeif1qxpTIbsFmAIHGe9VdadZNQbaQQoAzVO3sjJJuuvJHnPiGDN46no461yS284vBLaEJdD5GVjhZV/ut/j2rufEQU3KoOWBBOO1Vdf0yAWCXtqAjwAbiv8S/4iqp1OVI3qU1LctaL4is7oCxuH+x6hF8jW1yQrE/7J6N+H5V0BVl+8pH1FZZ0vSvFekwTXdujybdpcAbgw61kN4GurP/kH6rdonaNbl4/6kVk1Tk9dBr2i00Z1iqzHCqSfQCs7UdYsNNk8q4m3XLfctYBvmc+gUdPqcCuek0S8hH+nR6pcoOudQkZT+ANWNPn0yxBSC0S1J6lU5P1PU/jTUYLXcH7WXZfiLHZXOo3iX+pRLBHESbWxVtwhJ6u5/ic+vQdqwfie2+20GwUgFy7n26D/ABrtYXSdA6EMp7ivP/H0jXXjS0t0yRa2gZh6Zyf8K6cPKUql30OSvTUYKC6ss3kUR8NLFCQUgVSpHtxXSfCiAtd3txjgJtz9SP8AA1xdjKzWF7FnK+USB74r1r4d6YLDwzHIVw853H6Dj/GqV1dG82krI62loFFBiFFFFMQUYoooAKKKKLgFFFFABRRRTAKDRSUCD6UUtFJjEopaKAEopaKAEopaKACiiigAooooArajB9osnUDLD5l+ormbayiN0bxQyyhdpKnG4e4712ArDu7c2E7zBSbd+SQM7D/hXNWhfVG1KdvdMybyrtfKlt0lGcgOoOD61zVmfs3xA1e3bgz28UwHqQMGuwe+tI4zI08Sr6lhXDai8yfEKw1CSIxQXdu0UW4YLKpxkjtyc/SooxbuvIK0rWfmdbRk0CisjcQmnC5deDyKYarXt5b2Nu091MsUQ6s1CTeiB2WrLq3EszbVO0d8VooCFGetchY+NNDklEQlkU5ABZMBjmtqTxPo0SbzfRnnbheSTWnsprdGTqwezJNWhv0ie50zymuQvMUudsmOmCOhrhY73x2Jy5uBnOfJksgF+mRz+tXdY+IypuXTUB44dxnPPX6Vyd/4x1e9nUrdyRqv9w7c/lXVToztsc868O56ZoeutqMbw3lv9kvoRmWIn5SP7ynuP5U3UtcSJTHakPIerjov+NeYp41uzNHHdN5pU7RNj5lzwQT/ABD61U1jxTeiV7NY0jK8MwB+aj6pNysXHFU1G7Ogu9daOZvIs5L18/O5fYufr3qZ9ae+00wi0kt2kG2QOwIAz2I61wMes3iyKzSblB5XAANdRp+qW1+oVG2yY5jbr/8AXrSpQ5FsTRxCqS+L5HTeGNT+wX32eRsQTkDnordj/Su7zXluMV2ej6vJeWIVmHnRfK57n0NcVaH2jtXY2biQLHjua5bxAE/cEKBIScnHJFbjMWJJOTXL6vP52oMM/LGNo/rWdFXkOWiNHw+xa3kT+6+fzFcFqV6lx4i1u94Z3k+yxD0VcAn9K7bRJlt47yVzhI03sfYAmuO8OSQ/Z/38QM07tKGYZ5JJruh7vMzklrUSFtoGgtVjKnz7pgir7V75Y24tLC3t1GBFGqfkK8j8E6Rc6x4oF3cqfLtX3EdAMHgfn/WvZKYpu4tFJQOtMgWiiigAzRmkNHegBaKKKACiiigAooxRTASg9KdSYoASlpKXNK4BSUZooGFFLmkPSkAUtJQKYhaKQ0UALmikpaAAdKDgjFFFAEH2O237/s8W712DNcB8UlMFz4bvx/yzvGiY+zLx+or0auK+KtqZ/BE06jL2k0U4PphsH/0KqglzEVb8rYsUgkiRx/EAakrF0G+FzYR8/wAOR9K1wc15048smjuhLmimOrzD4hak764tmSRDbRhgvqzc5/LFen15t420Ka+8W2vl5Ed1GN744XbwT+WK6MI4qpdmGLUnTtE42wW8vrxILVHeVuioMmu1h8J6jHAGnRIRjH72VVx+tQ6x8Orm209dQ0l3LoPmidsMR/eB4/KoPBuhX2uX1/Y3dxNbXdvEJI1kGc9euevbpXdKoqivBnHCl7N2qIsjwh5rHOqWaggAKhZyPyGKsx+CrTH7zUZScYGy3GP1au3X4dailvZtbaoQ7hfPWSIMEyOSMY70+fwXr8F1HDC9rcxuCfMyU249Rz19qyc6q2OmMcI92eXt4Du4NQR45or22DbiEIR/oVY/yJqfXfC81+yzMIbOcDBaeZAGH0BzXZ6rouv6dC8k2ll0UZLxShh+XWsNvCniSYtI2lyAnk5dB+maftJtqTLWHocripaM88uNEvrdiBGkwH8ULhh/jVJTLbzKRujlQ5HGCK759B1kwRz/ANmTGOQ4Q8c/rWRqfm6YCuoW20Z2lZAG5x0reNZvdHJUwtNaxkYY1q/WMp9obBOcnqK2vDfip7DUIzdH5WYK7jupPOfp1rnrq4s5mH2e2kjYnoG4P0FQTwvBIYpFKsOxq3ThONmjmVWpCV07n0IWATfn5cZzXGO++R3J+8Sa2I78jwpbu7fvmhWM/wC9jBrCBGK8ijCzZ7kpXSE1K7+y+GtSVT+8uQlun1Y4/lmoYrWKNomAwY1Cj04GK0tC0yLX/FFlp86b7aBHup1zjttT9Tn8K9Ct/BGjQTiUpNLg5CSPlfy710tNJHNGa52xvgeze30RppFKm4k3DI/hAwD/ADrpsUKAqhQAAOAB2paLEN3dxMUgFKaD0pgFFJRQAtJRRQAClpB1paACiiigApaQUtNAJRmiigBKKB0opDCiiigAooooAKKKKBBRRRigApaTFLTAKBS0lIArM8Raf/a3hzUbADJnt3VR744/XFalFNaaiaurHhHgvUyLWKKU4aMmNge2P8/pXfK1ec+I7BvCvjy+t8FbW6JuYT2w3JH4HIrs9J1FbyADI3qBn6EZrPF09eddR4OppyPdGuGqGW3FzPBnGFfJ+lKGqa3P75a4jtZoYBUggEEYIrn7yyNpciSPcoIOyRThlz1GRW/TZYlmiKOMg1UJOLCLtvsQQeJ9WjFogkieOFwZNyfPIgGNu7PB75x2ratvGsUmqRwTWE0FoYiWuWIYB8jAwOcYzz9K5hDPpd2sqgMAeCehHpWnJd6XfR5aN7ab1Vcgn8K7I1XbcxrYSlJ3UfuOju/Fvh1IcTavaJllXDtg8kdjVifWNJ8h5G1Cz2BSc+avSvP5FVhyoYZxyKRoYN2fJiz/ALgput5Ef2Z2kP1LxhostlamzkmuAWG4RwP+74P3uK8j8TXU+u3mRE0UCuzfP1JPf8hXf61qkdpGUQhpDwAK5CKAzuXcfLnJPrVwn1sOeDhGNnK5Q0jRUt8XDIC/8Oe3vVg6I9/4msiyfuTzIfZef16VrqMVbtLhLWRpWHRDj61MqstWifYwsl0HanKonFvF/q4+ce5qnuAGSQABnJpm8u5ZurHJrL1q8cRpY2wLXFwQiqvXJOAKVOm3aI6tVQTkej/Cqz86DU9bYf8AH1KIIT/sJ/8AXP6V6Liszw/pMeh6BY6bGBiCIKxHdurH8STWnVzd2YQVo6iiiiipZQUlLQaBjaKWigApKWigBKWiigAoFFFAC0UlFFwCkp1FMBo6UUUVIwopaKAEopaSmIKKKKAFHSiikoAWiiigAooooAKWkozQBwvxO8OnXdKikt1H2+2DPB/teq/iP1xXmXhnWik0YYFZAvlMh6gqD/hXuWtnCwH3NeReN/DctpdHxDpSHcp3XUKjrj+Mf1/OlConJ0pfImpTcUqsPmdjbXC3EEcqHKuoYVdteZh7VxXhbVo7nTLZEkBaOIBlz3zXWafdZmCt1PSuOpTcG0dkJqcbo2adSCnKCTgDJqB3KOqJc/ZTJaANJHz5TDIkHcVwlx43soJfLlt57eQHDLgMB/IivUPskxH3R+deZfEDwdfT6pHe2liXjkGJGjI6jtj39a6qCi3aZjUqzgr03qTReM9NlXi8tx7OGU0y68U2ske2LULSPPVt+TXl0kMkEhSSNkbONrKQamtLQ3N2sLgrnOeMEV2/Vqa1uYLMqzfLynZCS1uJNyzm6Ynqo4/OrWABgDAqrpunx6fbCMHcx5LetXOtc0mr6HUpSkry3GYxUc7bVA9TU5FZupXAjVsdUUmnFXdiaj5Y3KWo6r9mR0T7wwM+5/8ArVtfC/RJNf8AFTaxcqTbafhlz0aU/dH4dfyriba0vNc1eOytIzLcXEmEUfz9gBzn2r6U8MeH7fwzoNvpsB3FBulf++5+8f8APpXXJKnGy3Z5sZSrTu9kbFFFFcx2CiigUUhBRQaKAENFFFAwooooAKWkHWloAKKKKACjFFFABRRRTAbRQOlFSMWikpaYBRRRQAUUUmOaAFPSkpaSgAozRRQAtLSCigQtFJRTAyde4ig/3j/KsXAIwRkHsa2dfP7uAf7RNYwrhrfGdVL4DzXxBoc/hbVDq+koWspDme3H8I6kj2/lWlpfiO3vLb7Qr/dC7h0IY9q7K7txcQMhAJ7ZryvxD4an02WS/wBMVvLzmaAD7uDnI9q6ac41fdnv3OapCdG8qeq7HrWm36XtsrA/MBzWnbuI5gzdK8X8OeLNuI5nMciITuB6nP8AhXeweJZMEP5blcZ7HkZH86ipQlCRUK8KkdDvDNHjdvXHrmsnVbtJFSFDkA5JrnH16V1UjbgjsKry6m5kLu2M/pUNSasXCMYu5pT20E5UywxuVORuUHBprW8THJiQ+5UVQTWozceQy84zkGppdVgjUnDMfQVm4z2N7x3LItoBz5Mef90VU1Zo4tNkXaoL/KoAqnJrrjhIV/E1j6jqwbEtzKoGcADoKuFKTZMpxSK11MtvCXbr0A964691Fpy8MYLu5K8d+aXU9Ymv5mSPhDgKAOa2PDmii3kW5uFBn/hU/wAH/wBevTjFUo80tzzJ1JYifLDY9N+FnhSDR9GOpzoG1G5JUsefLQfwj8etegVmeHYvJ8P2a45KbvzOa06xcnLVm0YKCsgoooqSgpaSigQtB6UUUAJRQaKBhQKKKACgGiigBaSlpMUAFLSUUALS0maM00A0dKKKKkYUtFFABRRRTAKKKKBBSUtFACUUUUAKKKKO1ABRRWRr2v22hWjzTEFgM7c9PrVQhKb5Y7mdSpGnHmk9BuvNzAv1P8qyBVDStem8R2Q1CUbY2dliG3Hyg4z+eaviuGvHlqNPoduHlz01LuLWbqVvg+co4PDD+taVIyh1KsMgjFZGp5P4n8Kr81/pybSeZIh0+orn7PW7uzuMTMxG5dwPUY4/kK9ZuYTBK0TDK9s9xXGa/oFuT5ojIQ9GXqp/wr0cPibrkqanBiMJrz0tDNt/E+1DvY8Jx9QasDxHG6pvlyGzkE9KwJdFuIyfKZZF/I1WNlcp96Bx9BmuzkpS2OF1K8NGjrYtdt9wcSgPt3c9vany+Jo1A3SqcjJAHNcWYpBwY2H4UoilbpGx+imj2EA+tVNrG/d+JWeNxFnJxj29axJrq5vZMMzMWYkKPU1NBpN1MRlPLX1f/Cuj0zSobJd+N0p/iP8AT0ocqdNaDjCtWfvaIq6To4tcTzgNN2HZf/r109mnIHtmqiplxWxo8Hn6jBFjO6RV/WuKpNyep6VKnGnG0T1mzj8mygix9yNV/Sp6b0FOpozYUEUtFMQmKKWigApM0GkpDFzRSUDrQAtFLSd6AFHSiiigAooooADSUGigAooooATtRS0mKQxRRSdKWgAoopaYCUd6XNJ3oEFFFJQMWikxS0AFFFVb29W0j9ZD91acYuT5YkVJxpx5pbCahfLZxYGDK33V/qa8O+IerzX2qppsLF23AHByWc//AKwPzr0u/uzFBPezsTsUufw7V5V4TtW1zxtLfS8x2pMjH1cnj9cn8K9TljhaLk9zw1OWNrpdD0rSbFdN0m1s1/5Yxqp9zjk/nmrtNzilzXzTbbbZ9XGKikkLRmkzRSGUdRQTJgD505Hv7VjOiyIUdQVYYINbdzxN9RWdcxYPmKOO4HanF62KtocbqOnvYzZGTC33W/pVMV2U8UdzC0UgyrCuTurV7S4MTcjqreortpzurM5qkLEYFLmhQT0GaVULvg9B1rW5nYkhj3Hcw47e9W1pqjAGOlOqCkrE0a55rY0W6hsL+G6uM+XHICcdfSsuNcIKpa/KYtGcKxDM6gEfXP8ASiklKok+4V24UZNdj3W3uIrqBJ4HDxuMqwqYV5B4G8YSwKY5iXUH97H/AOzLXrVvPFcwpNC4eNxlWFdOIoOk/I8/C4pVo+aJqKKXFYHWJQe1LRRcQhptOpDSGJRS0UALRSUUALRSUuaACikoxQAGilooASjFLSGhAFFAooGFFFGKACiiigAooopCCiiigYUUhrPvNVig3JEwklHHHIU+9XCnKbtEzq1YUo80mTX18lomBhpD0X+prnnd5pDJI25j3pHZ5XLuxZjySaUV7NDDxpLzPncVipV5eRzvjW9+x+H3GeZWx+A5P8qyvhvZiDQJrkj57ickn2HT+tQfEW43CG27KuT9WP8AgK1/A4A8LwAdnf8AnXn5rN8qiepk1JazOiopaSvDPfFFFFJQBUu/9Yv0qHtU1399fpUIpFrYrSWqOcj5T7VQvNLaeIjCuRyvHNbGKUdapTaE4pnC740BCjn6YpiDJJrS1u0FvqBdRhJRv/HvVFRiu2DurnO07iil9qMU5RTFbUuwgOmQfasPxcxjsbUes3P5VbEkkUhMbsvrisXxPLJLBbh2LHcx5/CqoK1RMjEu9GSKlhdSWN5HOnO08j1HcV6x4b8QfYChLF7ObBIH8Oe4/rXkkODGreorpvDV5uR7NzyvzJ9O4r6FxjOPLLY+SU5U5c0d0e9xSJNGskbBkYZVh0Ip9cF4f8QjSla3u9xtTyCBnYf8K7a1vLe9hE1tMksZ7qc14tehKlLyPfw+KhWin1J6KKKwOkMUho5ooGGKSloNACUUUUALSUClpAJS0YooAKKKKYBSGikNAC0UUUDCiiigAooooAKKSo5p4oE3yuFHvQk27ITairslqrdX8FoP3jZbsg5JrJu9aklyluDGv949T/hWWSWJJJJPUmu+jgW9ZnlYjM0vdpa+ZZ1HWbibbFG3l+Y21FHU+5+gqJECIFH/AOuqVtmfUp36pAojX/ePLfptFaAFelGEYK0UePOpOo+abuAFOooxTJPMvGrGfUrgjkRuq/kMf1re8BzB9Ekh7xzHj2IB/wAawtVjN1PdHrvdj+tTeBbsQ381sxx5yZA9x/8AWzXk5pDS59Fk804OPY9BopKK8I9sWkxS0jHapY9hmgClcsDMQOwxTB0qPJZix6k08UjRDqQUUUAYHiNgZLde4BNYwrS1wl9S45CoB/WqAjPriuynpBGElqMJwOaYJmB7EelPmQoAPWogK03I2JNwbmsLxEQViHoGNbdYmqRPd38NtGMtIwjUe5IH9a0p/EZVn7jEvLP7DdtbrnAVSPoQD/Wn2btZ3Mc68spyR6j0rW8SxBNYZ1HysNo/Dj/CsjBZgB619BD4UfKVPiZ3cbLLErrgqwyPpWfDqd3oOo7UmkWM/Mjqeg9D6io9Aud9s1sxO6M5XP8AdqxrNt59l5gHzxfMPp3qmk9GYxbT0O50fxtDOiJfADP/AC3j5U/Udq6uKeK4iEsMiyIejKcivny3uZbZt0T49QeQa3tK8VzWEwMbtAT15yjfUVwVsFGWsND06GYThpU1R7RSiuW0nxnaXiqt2BC5/wCWgOUJ/pXTo6uodGDKRkEHINebUpTpu0ketSrQqq8GPpO9GaTNQahRRSd6AFpaSigBaKSigBaSigUAGDSGnUhoABRSUUDDvS0lJmgB1ITgEk4A9aqXeow2gwzbpOyDrWDd6hPeHDHanZV6V00cLOprsjixGOp0dFqzTvNZjjylvh2/vdh/jWLLNJO5eVyze9RO6RIXdgqgZJJwBWTJqlxeEx6XDuHT7RJwg+nrXq0sPCktFqeFXxVSu/eeho3V3b2cXm3Eqxr79/pWFc6tqOoRSHToDb2yqS1zKMcDuKuW2hx+cLi+la7n65f7o+gqfWPmsBaLwbmRYRj0J5/QGtjBE2hW5t9Gtw5JkdfMcnqS3NaYPNMUBVAHAAwKcKQxwoc7UZvQE0CorlttpMfRG/lSGcCwySfXmshVn0fVYboIQm/zYz2YZ5H8xWwRiteDTI9b8OSWpIWeKQtE/wDdJGfyNYYyl7Smd2W1/ZVddmdFFIk0SSRnKOAyn2NSVz/ha5kNlJp9yCtzaNtZW6he39a6CvlZxcZNM+ti01dCUy4/49n+lSYpJF3RMvqKkoylqSokPrUtI0CkZwiFm4AGTTHnij+84z6Vn3lybhfLjJVe5PemlcRj3LmSZpD1Y5pg6VZeyZjkSL9CKiuLeW1h8yRcKfun1rqi1sZsozNukPoOKYDTe1OrYwHDFM8N2jX3iQ3Z/wBVYo1wx9+iD8+fwqO7lENs7ZxxgV1uj6U2jeG9kqbby72zT+qj+FfwH6k104aHNM5MZU5YW7mD4iizbRTd1fBP1H/1qxIUAXeRyeldVrcW/R5zj7uG/WuYHQAV7UNj5yurSH2ty1pdpOueOo9R3rsEKTRBhhkdc/UGuLIzWzouoCMC1lOAT+7J/lVmBnXcBtbuSI9Acr9O1QHB4boe/pW7r9tuhS5Ucpw30Nc/nIpFInhuZrGb5W+XuvYj1rq9G8T3VkQbebaD/wAsn5Rq5GL9+vktww+4f6UQSmGQxyDAz37Gk4qStJDUpRd4uzPa9K8V2V+RHPi2n6YY/Kx9j/jW9mvDYbt4xhvmX9RXSaN4pu7DCrJ58A6xSHkfQ9q8+tgOtM9LD5k17tX7z0+isrS9fstWAET7Ju8T8N+HrWoK82UZRdpI9eE4zXNF3FpaQdaWpLCiiimIKWkozQMWkNLmkoEJSUhIAyTxWXeaxHHlLfDv/e7D/Grp05VHaKM6tenSV5s0JLlIdxk+UDp71jXmsvJlLcFE/vHqaq/aw04kcliR8xPb6VSa5j+0hNhLHkqo4A9z2r0qGEjF3krnjYnHzmrQdkTSIy4ZmyW5J96oTXp854bSPz3Vipfoin3P9BmpnRbyMi57NvEasdufQ+v41Y3os2Qqld2Rge9dsbo81pPUzjpTysJdQZp2HRNuI1+i9/xq6IWTCiMqOwAqyCEDOWDDeDxQHVXX5k27s5GaXM+hXKiuVZSMqRnpxVSWBp9atYyjfuEabGO5+Uf+zVoRyKqpk9GP8qZAwE0zbkxkqNuePl9/ejmYJIlCPz8p468U7YwVWI4PSnRMoCEsBhuc5/SlRlHlkn7pORSbY0kN2sCAVIJ6cVDqClNOnYgg+W3H4VbDKCBuXHPIzxxXLeI/Fmn2Ea2EcizzysUfYeIwcDNF2Fl0Md7eYo8oicxgn5gOK3fDCSqs+5GEbYZWI4PaqF9GFImW4VEEezbg5zjGPxq5pN1CmqrMZ0EcsYj8s5yDgDHpjIqptuJVKykmdCfDz3tw2pWQxewoFaPp9oTuv1GMj8qTy2GPlbkdCMEexHrXRaA//ExKAZ3ID+RH/wBereq6Eblprq2TF0eCrNhZBn9D714eLw/O+Zbnv4XFun7ktjk9jZxtOR7UojYhvlPHWnyExvLDIpSVAAyEEEfnRvU5G4coBn3ry3FJ2Z6vO2row5k8u5YdicilWrF5GTIG28etQAVmdHQDCjj5kU/UULZwf88lqQdKkXtQAkdtEhysaj8K5nxdcg3UFsDwibj+P/6q61RVV9IspbxruaASykAZc5Ax7dKunJRldkSu1Y8+jV5OERm/3RmnMrxnDoyn/aGK9JMaoAERVX0UYq5p2iNrUpieMG3H+sdlyAPQe9bxquUrJGM0oR5pM4bwroH9p36ahdxn7DbPmMHpLIP6Dv78etdNd5uJJS55Ymu8vtCgh0mG30+ERrbLhEXuO/4964m8jBOEPzueR6DvXt0IqMTwa1R1J3OX10CDQ5c9XYKPfn/61ccDXVeN51RrKzQ9AZGH6D+tc7YWM2oTiKEcfxMeij3rup/CebXd5jIopLiURRKXdugFLrtommWkMbTZu3bcVX+FR/8AXrqZY7Xw3pUtwF3ygYyerN2H0rzy5uJby4eedy0jnJJqpMygru51miasmpWpsrsjeRtz61k3MD2ty8EgwyHH1HY1jxO0MgdTgj3roJp11SzWbI+0xLyf76/4ihMpqzKOSDkHBHQ1bKLeoHBCyDhqo7s0+GbyZA38J4NMTRrIuxQu7OBjNOBIOQcGmAgjIORTgasyLcN68bAtnI6OvBFdjo3jKaELHe/6RD0Ei/fX6+tcLSqzI2VJBrOpShUVpI1pVp0neDPbrO+tr+DzbWZZE9u31HarVeM2Gqz2kwkhkaKQfxKeD9RXdaR4yhnCxX+2J+nmr90/X0rya+ClDWGqPaw+Ywn7s9GdZRTFdXQOjBlIyCDwadXEekhaKSjNAC0lFFAHI3Wpz3hwzbI/7q1UaYJxgs390daYAzDuo/WnqoUYAr6OMIwVoo+NnOdR803dkbpJNxIxVP7qHGfqakRFRQqKAB0AFLRVCQ4UooFL0pDFLM3DMTj1oxSDmpUXNAyPBqGyUiAsf43dvw3HFW7hWS1ldRllQkD3pY4fKiRP7oAouFhoFDssaM7sFVRkkngCqur6tZaHYPeX0yxov3QTy59AO9eWa748vdYJitV8i3ycY5/yff8AlSukWot7G/4s8bBQ1hpr8kYeQeleelmZy7MS5OSfemhSfmOST1J704cdjUN3N4xSPUrG5j1TSoZ+okQbvZh1/Wqk0TW8gJ5Gcg1zPhTWhY3hsp2xbzn5STwj+v0PT8q7qSJZY2jYdf0rWLuc01yyOw8LakPt1p5rZLD5W9QR0+teiAjqDXhukzMsLQMxEkLcEdcdq9R8M68upw/Z5yFukH/fY9frXFXhZ3R30anNGzNLUtItNUQCdCJF+5KnDL+Pcex4rkr3Qb6wO7YbiIf8tIhyPqvX8s13ZBHWkFefVoQqbndRxVSjtseaKVcHBDDoaoSKFkZR0Br0670exvuZrdd//PRPlb8xWFdeCI3ctbXsiZ7SqG/UYrgngpr4dT06WY038Whx6ipFwCK6MeCb1T/x825/MUDwXf78m4twPqf8Ky+rVexv9cofzGADTxyRgZPpXTweDdpBuLzI9I0x+prbs9IsrAZhhG/++/LVrDB1HvoYVMwpRXu6nM6b4auLorLd5hh/u4+Zv8K66C3itoVihQIi9AKlpkkixjJ5J6KOpr0KVCNNaHl1sROs/e2EllESFjk9gB1J9BXNan4blmZ7yEAzPy8Q4x7CukjhYv5suC/RR2Ue3v706eQQW8kp4CKW/IVsm09DHZXPDNS0aLUtTnuLjzNyt5aqGwAF4/nmrdrZx2UQiijCL7d6un5nZu5JNO2Blwa9RKyPJlJt3OU8bEjSIvTzMVwQ6V2Pjq+jCw6epzIreY/PQY4rjQaTNqew6p7a4a2kDAnbnnHb3qDNAOaRb2LsjAPkfdbkYpu6kg248uQ4Q9G/un1+lMO5XKN1BwapEGrYT7kMR6ryPpV0GsCJ2jlV16ityKRZYw46GrTM5KxKKcKYKetMgevBqVWK8qcVFilBosK5uaT4kvNLYKj5iJ5jblT/AIV32keIbPV1Cxt5c+MmJjz+HrXkp60+KaW3kWWF2R1OVZTgg1zV8JCrrszsw+OqUXbdHtwNOrnPC3iSPWoDDMQt7GPmX++P7wro68SpTlTlyyPoqVWNWKnHYKSloqDQ/9k=" alt="Illustrated portrait of Tarang Shah" class="hero-photo-img" width="380" height="460" fetchpriority="high" decoding="async" onerror="this.outerHTML='<div class=\'hero-photo-img photo-fallback\' role=\'img\' aria-label=\'Tarang Shah\'>TS</div>'"/>
 
       <!-- floating chips -->
-      <div class="photo-chip chip-1">🧠 RAG Expert</div>
-      <div class="photo-chip chip-2">☁️ AWS Cloud</div>
-      <div class="photo-chip chip-3">🤖 Agentic AI</div>
-      <div class="photo-chip chip-4">📊 IEEE Author</div>
+      <div class="photo-chip chip-1">🧠 RAG &amp; Agents</div>
+      <div class="photo-chip chip-2">☁️ AWS DevOps</div>
+      <div class="photo-chip chip-3">🤖 Multi-Agent AI</div>
+      <div class="photo-chip chip-4">📄 IEEE Published</div>
     </div>
   </div>
 
@@ -904,8 +960,10 @@ body{cursor:auto;}
         </p>
         <p>
           Proven ability to reduce operational overhead by <em>60%</em> through workflow automation.
-          Published researcher with IEEE-conference submissions spanning AI-driven recommendations,
-          synthetic data evaluation, hybrid intrusion detection, and explainable reinforcement learning.
+          Completed a 7-month AI/ML research internship at Minutus Computing and hold an offer as
+          <strong>Junior AWS DevOps Engineer at Trimaya TechnoSol, Pune</strong>. Published IEEE
+          researcher with papers spanning real-time vision recommendations, synthetic data evaluation,
+          hybrid intrusion detection, and explainable reinforcement learning.
         </p>
         <p style="margin-top:1.5rem;">
           📧 tarangshah1980@gmail.com &nbsp;·&nbsp; 📞 +91-9322537257 &nbsp;·&nbsp; 📍 Solapur, Maharashtra
@@ -921,7 +979,7 @@ body{cursor:auto;}
           <span class="sl">IEEE Papers</span>
         </div>
         <div class="stat-box">
-          <span class="sn" data-count="8">8</span>
+          <span class="sn" data-count="7">7</span>
           <span class="sl">Months Interned</span>
         </div>
         <div class="stat-box">
@@ -966,9 +1024,9 @@ body{cursor:auto;}
         <span class="skill-cat-icon">🧠</span>
         <div class="skill-cat-title">LLM &amp; Generative AI</div>
         <div class="skill-tags">
-          <span class="sk-tag">RAG</span><span class="sk-tag">LoRA</span><span class="sk-tag">QLoRA</span>
+          <span class="sk-tag">RAG</span><span class="sk-tag">Multi-Agent AI</span><span class="sk-tag">LoRA / QLoRA</span>
           <span class="sk-tag">LangChain</span><span class="sk-tag">HuggingFace</span>
-          <span class="sk-tag">Ollama</span><span class="sk-tag">Agentic AI</span>
+          <span class="sk-tag">Ollama</span><span class="sk-tag">FAISS</span>
           <span class="sk-tag">Prompt Eng.</span><span class="sk-tag">SLMs/LLMs</span>
           <span class="sk-tag">Attention Mechanisms</span>
         </div>
@@ -1022,10 +1080,10 @@ body{cursor:auto;}
         <span class="skill-cat-icon">🛠️</span>
         <div class="skill-cat-title">Tools &amp; Languages</div>
         <div class="skill-tags">
-          <span class="sk-tag">Python</span><span class="sk-tag">R</span>
-          <span class="sk-tag">SQL</span><span class="sk-tag">Git/GitHub</span>
-          <span class="sk-tag">Docker</span><span class="sk-tag">Linux</span>
-          <span class="sk-tag">Jupyter</span><span class="sk-tag">REST APIs</span>
+          <span class="sk-tag">Python</span><span class="sk-tag">TypeScript</span><span class="sk-tag">R</span>
+          <span class="sk-tag">SQL</span><span class="sk-tag">FastAPI</span><span class="sk-tag">React</span>
+          <span class="sk-tag">Git/GitHub</span><span class="sk-tag">Docker</span>
+          <span class="sk-tag">Linux</span><span class="sk-tag">Jupyter</span><span class="sk-tag">REST APIs</span>
         </div>
       </div>
 
@@ -1041,19 +1099,28 @@ body{cursor:auto;}
     <div class="section-label">Journey</div>
     <div class="section-title">Professional <em>Chapter</em></div>
 
+    <div class="exp-offer-card sr">
+      <div>
+        <div class="exp-offer-kicker">🎯 Job Offer Received · Joining March 2027</div>
+        <div class="exp-offer-role">Junior AWS DevOps Engineer</div>
+        <div class="exp-offer-company">Trimaya TechnoSol · Pune, Maharashtra</div>
+      </div>
+      <div class="exp-offer-pkg">
+        <div class="pkg">3.10 LPA</div>
+        <span class="pkg-sub">Full-Time Offer</span>
+      </div>
+    </div>
+
     <div class="exp-masthead sr">
       <div class="exp-role-big">
         Technical Project <em>Intern</em>
       </div>
       <div class="exp-meta-col">
+        <span class="exp-status-pill">✓ Completed</span>
         <div class="co">Minutus Computing Pvt. Ltd.</div>
-        <span class="dt">Apr 2026 – Oct 2026 · Part-Time Remote</span>
+        <span class="dt">Apr 2026 – Oct 2026 (7 Months) · Part-Time Remote</span>
         <span class="dt">AI/ML Research &amp; Experimentation</span>
       </div>
-    </div>
-
-    <div class="exp-offer-band sr">
-      🎯 <strong>Offer:</strong> Junior AWS DevOps Engineer @ Trimaya TechnoSol · 3.10 LPA · Joining March 2027
     </div>
 
     <div class="exp-modules-grid">
@@ -1106,6 +1173,79 @@ body{cursor:auto;}
 
     <div class="proj-card">
       <div class="proj-num">01</div>
+      <div class="proj-tag-row"><span class="proj-tag pt-coral">Multi-Agent · Orchestration</span></div>
+      <div class="proj-title">APEX — Multi-Agent Orchestration</div>
+      <div class="proj-desc">
+        Multi-agent orchestration platform for everyone. Spin up a Legend (orchestrator) and a fleet of
+        Anchors (worker agents), each backed by any model — OpenAI, Anthropic, Ollama, OpenRouter, or custom APIs —
+        to decompose and execute complex tasks in parallel.
+      </div>
+      <div class="proj-stack">
+        <span>TypeScript</span><span>Next.js</span><span>Fastify</span><span>BullMQ</span><span>Multi-Agent</span>
+      </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/SurajsinghBayas/apex" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
+      <div class="proj-bar"></div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-num">02</div>
+      <div class="proj-tag-row"><span class="proj-tag pt-teal">SIH 2026 · Marine AI</span></div>
+      <div class="proj-title">ORCA — Marine Intelligence Platform</div>
+      <div class="proj-desc">
+        Deterministic keyless multi-agent marine intelligence platform built for Smart India Hackathon 2026
+        (Problem ID 26176 · ISRO/DoS). Supports 11 Indian languages, a live-data layer with honest reference
+        fallback, Leaflet spatial mapping, and a 3,306-check CI suite.
+      </div>
+      <div class="proj-stack">
+        <span>TypeScript</span><span>React</span><span>Express</span><span>Leaflet</span><span>11 Languages</span>
+      </div>
+      <div class="proj-links">
+        <a class="proj-link live" href="https://orca-marine-assistant-three.vercel.app" target="_blank" rel="noopener noreferrer">Live App ↗</a>
+        <a class="proj-link" href="https://github.com/tarang-shah-18/orca-marine-assistant" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
+      <div class="proj-bar"></div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-num">03</div>
+      <div class="proj-tag-row"><span class="proj-tag pt-gold">RAG · Knowledge Graph</span></div>
+      <div class="proj-title">Multi-Tenant AI Knowledge System</div>
+      <div class="proj-desc">
+        Full-stack multi-tenant Retrieval-Augmented Generation (RAG) platform for secure document ingestion,
+        semantic search, and AI chat across isolated workspaces. Features interactive 2D semantic knowledge
+        graphs and automated insights powered by FastAPI and HuggingFace Transformers.
+      </div>
+      <div class="proj-stack">
+        <span>FastAPI</span><span>React</span><span>PostgreSQL</span><span>RAG</span><span>Force-Graph</span>
+      </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/tarang-shah-18/Multi-tenant-AI-Knowledge-Management-Insight-System" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
+      <div class="proj-bar"></div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-num">04</div>
+      <div class="proj-tag-row"><span class="proj-tag pt-coral">NLP · Safety-First AI</span></div>
+      <div class="proj-title">Healthcare Chatbot NLP</div>
+      <div class="proj-desc">
+        Offline, educational healthcare information chatbot answering general wellness questions and explaining
+        medical terminology using verified public-health documents (WHO/NIH/USDA), Sentence-Transformer + FAISS
+        semantic search, extractive citations, and a strict no-diagnosis safety layer.
+      </div>
+      <div class="proj-stack">
+        <span>Python</span><span>FAISS</span><span>Sentence-Transformers</span><span>Scikit-learn</span><span>Streamlit</span>
+      </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/tarang-shah-18/Healthcare_Chatbot_NLP" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
+      <div class="proj-bar"></div>
+    </div>
+
+    <div class="proj-card">
+      <div class="proj-num">05</div>
       <div class="proj-tag-row"><span class="proj-tag pt-teal">ML · EDA · Classification</span></div>
       <div class="proj-title">US Accidents Severity Prediction</div>
       <div class="proj-desc">
@@ -1116,11 +1256,14 @@ body{cursor:auto;}
       <div class="proj-stack">
         <span>Python</span><span>Pandas</span><span>Scikit-learn</span><span>Jupyter</span><span>EDA</span>
       </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/tarang-shah-18/US-Accident-Severity-Prediction" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
       <div class="proj-bar"></div>
     </div>
 
     <div class="proj-card">
-      <div class="proj-num">02</div>
+      <div class="proj-num">06</div>
       <div class="proj-tag-row"><span class="proj-tag pt-coral">NLP · AI · Explainability</span></div>
       <div class="proj-title">Authentix — AI Fake Review Detector</div>
       <div class="proj-desc">
@@ -1131,11 +1274,14 @@ body{cursor:auto;}
       <div class="proj-stack">
         <span>NLP</span><span>Scikit-learn</span><span>REST API</span><span>XAI</span><span>TF-IDF</span>
       </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/tarang-shah-18/Authentix-Explainable-Fake-Review-Detection" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
       <div class="proj-bar"></div>
     </div>
 
     <div class="proj-card">
-      <div class="proj-num">03</div>
+      <div class="proj-num">07</div>
       <div class="proj-tag-row"><span class="proj-tag pt-gold">Computer Vision · IoT</span></div>
       <div class="proj-title">Real-Time Fire Detection System</div>
       <div class="proj-desc">
@@ -1146,11 +1292,14 @@ body{cursor:auto;}
       <div class="proj-stack">
         <span>OpenCV</span><span>Python</span><span>Computer Vision</span><span>Alert System</span>
       </div>
+      <div class="proj-links">
+        <a class="proj-link" href="https://github.com/tarang-shah-18/Vision-Based-Real-Time-Fire-Detection" target="_blank" rel="noopener noreferrer">GitHub Repo ↗</a>
+      </div>
       <div class="proj-bar"></div>
     </div>
 
     <div class="proj-card">
-      <div class="proj-num">04</div>
+      <div class="proj-num">08</div>
       <div class="proj-tag-row"><span class="proj-tag pt-teal">Web App · Healthcare</span></div>
       <div class="proj-title">AyurvedaHub — Hospital Management</div>
       <div class="proj-desc">
@@ -1180,9 +1329,10 @@ body{cursor:auto;}
         <div class="paper-index">01</div>
         <div>
           <div class="paper-title">StyleSense: Real-Time AI-Based Fashion Recommendation System Using MobileNet</div>
-          <div class="paper-desc">Filed &amp; accepted for presentation at IEEE Conference, September 2026. AI-driven real-time fashion recommendations powered by MobileNet computer vision architecture.</div>
+          <div class="paper-desc">Published in IEEE (ICNGWCET 2026). Real-time AI-driven fashion recommendation system powered by MobileNet computer vision architecture.</div>
+          <a class="paper-doi" href="https://doi.org/10.1109/ICNGWCET70105.2026.11800325" target="_blank" rel="noopener noreferrer">DOI: 10.1109/ICNGWCET70105.2026.11800325 ↗</a>
         </div>
-        <span class="paper-status ps-ok">✓ Accepted</span>
+        <span class="paper-status ps-ok">✓ Published · IEEE</span>
       </div>
 
       <div class="paper-row sr">
@@ -1374,7 +1524,7 @@ document.querySelectorAll('#hero,.stat-grid').forEach(el=>countObs.observe(el));
   const wrap=document.getElementById('projScroll');
   if(!wrap)return;
   let isDown=false,startX,scrollLeft;
-  wrap.addEventListener('mousedown',e=>{wrap.style.scrollSnapType='none';isDown=true;startX=e.pageX-wrap.offsetLeft;scrollLeft=wrap.scrollLeft;});
+  wrap.addEventListener('mousedown',e=>{if(e.target.closest('a,button'))return;wrap.style.scrollSnapType='none';isDown=true;startX=e.pageX-wrap.offsetLeft;scrollLeft=wrap.scrollLeft;});
   wrap.addEventListener('mouseleave',()=>{isDown=false;wrap.style.scrollSnapType='';});
   wrap.addEventListener('mouseup',()=>{isDown=false;wrap.style.scrollSnapType='';});
   wrap.addEventListener('mousemove',e=>{
